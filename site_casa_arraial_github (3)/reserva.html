@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Consultar datas | Casa Maré Serena</title><link rel="stylesheet" href="styles.css"><script src="script.js" defer></script></head>
+<body>
+  <div class="topbar">VAMOS PLANEJAR SUA ESTADIA?</div>
+  <header class="container nav"><a class="brand" href="index.html">maré <span>serena.</span></a><nav class="navlinks"><a href="index.html#casa">A casa</a><a href="index.html#comodidades">Comodidades</a><a class="nav-cta" href="reserva.html">Consultar datas ↗</a></nav></header>
+  <main>
+    <section class="page-hero"><div class="container"><div class="eyebrow dark">Solicitação de reserva</div><h1>Quando você quer vir?</h1><p>Preencha os dados abaixo para enviar uma consulta. A solicitação não confirma a reserva: a responsável verificará a disponibilidade e retornará para você.</p></div></section>
+    <section class="section"><div class="container booking-layout">
+      <div class="panel"><h2>Seus dados e sua viagem</h2><p class="muted">É rapidinho! Os campos com * são obrigatórios.</p>
+        <form id="booking-form">
+          <div class="form-grid">
+            <div class="field full"><label for="name">Nome completo *</label><input id="name" name="name" autocomplete="name" required placeholder="Como podemos te chamar?"></div>
+            <div class="field"><label for="phone">WhatsApp *</label><input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="(00) 00000-0000"></div>
+            <div class="field"><label for="guests">Quantidade de hóspedes *</label><select id="guests" name="guests" required><option value="">Selecione</option><option>1 pessoa</option><option>2 pessoas</option><option>3 pessoas</option><option>4 pessoas</option><option>5 pessoas</option><option>6 pessoas</option><option>7 pessoas</option><option>8 pessoas</option><option>Mais de 8 (consultar)</option></select></div>
+            <div class="field"><label for="checkin">Data de entrada *</label><input id="checkin" name="checkin" type="date" required></div>
+            <div class="field"><label for="checkout">Data de saída *</label><input id="checkout" name="checkout" type="date" required></div>
+            <div class="field full"><label for="notes">Observações</label><textarea id="notes" name="notes" placeholder="Ex.: vamos com crianças, horário previsto de chegada..."></textarea></div>
+          </div>
+          <div class="notice">🔒 Seus dados serão usados apenas para responder à sua consulta de hospedagem. O envio desta solicitação não garante a reserva.</div>
+          <button class="btn" type="submit">Enviar consulta pelo WhatsApp ↗</button>
+          <div id="form-message" class="form-message" aria-live="polite"></div>
+        </form>
+      </div>
+      <aside class="panel"><img class="side-photo" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85" alt="Casa de temporada"><div class="eyebrow dark">Casa Maré Serena</div><h2>Uma estadia para aproveitar Arraial.</h2><p class="muted">Confira as informações da casa antes de enviar sua consulta.</p><ul class="side-list"><li>Veja fotos e comodidades na página inicial.</li><li>Informe as datas exatas de entrada e saída.</li><li>Aguarde a confirmação de disponibilidade e valores.</li></ul><a href="index.html" class="btn" style="width:100%">Voltar para conhecer a casa</a></aside>
+    </div></section>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><div><strong>maré serena.</strong><br>Casa de temporada · Arraial do Cabo, RJ</div><div>Solicitação sujeita à confirmação.</div></div></footer>
+</body></html>

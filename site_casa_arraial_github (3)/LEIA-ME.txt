@@ -1,0 +1,26 @@
+# Site Casa Maré Serena — Arraial do Cabo
+
+Site estático inicial, pronto para publicar no GitHub Pages.
+
+## Arquivos
+- `index.html`: página inicial e apresentação da casa.
+- `reserva.html`: formulário de consulta de datas.
+- `styles.css`: visual e responsividade.
+- `script.js`: validação de datas e envio dos dados para WhatsApp.
+
+## Antes de publicar
+1. Abra `script.js`.
+2. Troque `5521999999999` pelo WhatsApp correto, com código do país + DDD + número, apenas dígitos.
+3. Substitua as fotos ilustrativas pelas fotos reais da casa e revise comodidades, capacidade e localização.
+4. Confira todos os textos e informações.
+
+## Publicar no GitHub Pages
+1. Crie um repositório no GitHub (por exemplo `casa-arraial`).
+2. Envie os quatro arquivos para a raiz do repositório.
+3. Entre em **Settings > Pages**.
+4. Em **Build and deployment**, selecione **Deploy from a branch**.
+5. Escolha a branch `main` e a pasta `/ (root)`, salve.
+6. Aguarde o GitHub gerar o endereço do site.
+
+## Importante sobre o formulário
+Esta primeira versão não consulta um calendário real nem confirma reservas automaticamente. Ela valida as datas e abre o WhatsApp com a mensagem preenchida. Para bloquear datas, calcular preços e confirmar reservas automaticamente, será necessário conectar uma base de dados ou serviço de reservas.
